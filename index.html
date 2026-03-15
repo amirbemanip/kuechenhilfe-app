@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Küchenhilfe Deutsch Lernen</title>
+    <meta name="description" content="Eine interaktive App zum Deutschlernen für Küchenhilfen">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="app-container">
+        <header>
+            <div class="header-content">
+                <div class="title-area">
+                    <h1>🍽️ Küchenhilfe Deutsch</h1>
+                    <p>آموزش لغات و اصطلاحات آشپزخانه رستوران</p>
+                </div>
+                <!-- Theme Toggle -->
+                <button id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+
+            <div class="search-container">
+                <i class="fa-solid fa-search search-icon"></i>
+                <input type="text" id="search-input" placeholder="جستجوی لغت (فارسی / Deutsch)...">
+            </div>
+        </header>
+
+        <nav class="category-filters">
+            <button class="filter-btn active" data-filter="all">Alle (همه)</button>
+            <button class="filter-btn" data-filter="gemuese">Gemüse & Obst (سبزیجات و میوه)</button>
+            <button class="filter-btn" data-filter="zutaten">Fleisch & Basics (مواد پایه و گوشت)</button>
+            <button class="filter-btn" data-filter="orte">Orte (مکان‌ها)</button>
+            <button class="filter-btn" data-filter="geraete">Geräte (وسایل)</button>
+            <button class="filter-btn" data-filter="hygiene">Hygiene (نظافت و بهداشت)</button>
+            <button class="filter-btn" data-filter="verben">Verben (فعل‌ها)</button>
+            <button class="filter-btn" data-filter="eigenschaften">Zustände (وضعیت و صفت)</button>
+            <button class="filter-btn" data-filter="basis">Basis (زبان پایه و زمان)</button>
+            <button class="filter-btn" data-filter="saetze">Sätze (جملات کاربردی)</button>
+        </nav>
+
+        <main>
+            <div id="vocab-grid" class="vocab-grid">
+                <!-- Cards will be dynamically injected here via JS -->
+            </div>
+
+            <div id="empty-state" class="empty-state hidden">
+                <i class="fa-solid fa-ghost"></i>
+                <p>هیچ لغتی پیدا نشد!</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Data and Application Logic -->
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
